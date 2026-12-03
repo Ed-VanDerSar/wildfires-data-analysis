@@ -1,0 +1,7 @@
+{
+"type": "FeatureCollection",
+"name": "aoi",
+"features": [
+{"type":"Feature","properties":{"ID_ANP":"7.6.01.032","NOMBRE":"Z.P.F.V. la Cuenca Hidrográfica del Río Necaxa","CAT_MANEJO":"APRN","ESTADOS":"Hidalgo y Puebla","MUNICIPIOS":"Hidalgo: Acaxochitlán y Cuautepec de Hinojosa; Puebla: Naupan, Huauchinango, Juan Galindo, Xicotepec, Zihuateutla, Tlaola, Chiconcuautla, Jolapa, Zacatlán y Ahuazotepec","REGION":"Planicie Costera y Golfo de México","SUPERFICIE":42129.3532,"S_TERRES":42129.3532,"S_MARINA":0.0,"PRIM_DEC":"1938-10-20","ULT_DOF":"2002-09-09","PCM1":null,"SINAP":null},"geometry":{"type":"MultiPolygon","coordinates":[[[[-98.100515115912913,20.071283824136867],[-98.176680443761896,20.0657844439841],[-98.227241601073416,20.106463410012374],[-98.201446774187716,20.158859609882658],[-98.068137558987928,20.236830094888557],[-97.85194112106285,20.247694274627644],[-98.026211675323381,20.096098672595875],[-98.100515115912913,20.071283824136867]]]]}}
+]
+}
