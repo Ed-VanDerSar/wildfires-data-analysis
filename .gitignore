@@ -1,0 +1,28 @@
+# Python & tooling
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data, geospatial files & model binaries
+data/raw/*
+data/interim/*
+data/processed/*
+!data/**/.gitkeep
+models/*
+!models/.gitkeep
+*.tif
+*.tiff
+*.nc
+*.gpkg
+*.parquet
+
+# Secrets & OS
+.env
+.DS_Store
